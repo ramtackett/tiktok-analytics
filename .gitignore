@@ -1,0 +1,36 @@
+# ---- ENV / SECRETS ----
+.env
+.env.*
+!.env.example
+
+# ---- DATA ----
+data/raw/
+data/private/
+data/tmp/
+*.sqlite
+*.db
+
+# If you want to be extra strict at first:
+# *.csv
+# *.parquet
+
+# ---- PYTHON / DS JUNK ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+.envrc
+*.log
+
+# ---- VENV ----
+.venv/
+venv/
+.envs/
+.envs/*
+
+# ---- OS / EDITOR JUNK ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
