@@ -6,9 +6,16 @@
 # ---- DATA ----
 data/raw/
 data/private/
+data/processed/
 data/tmp/
 *.sqlite
 *.db
+
+
+# ---- PUBLIC EXAMPLE DATA (SAFE) ----
+# ⚠️ Only put fake/anonymized stuff in data/example
+# data/example/ is allowed to be tracked
+
 
 # If you want to be extra strict at first:
 # *.csv
